@@ -257,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/gajendrapawar01/LeetCode/tree/main/2974-minimum-number-game/) | Easy |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/gajendrapawar01/LeetCode/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/gajendrapawar01/LeetCode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
+| [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/gajendrapawar01/LeetCode/tree/main/3000-maximum-area-of-longest-diagonal-rectangle/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |

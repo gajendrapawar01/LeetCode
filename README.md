@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3005-count-elements-with-maximum-frequency](https://github.com/gajendrapawar01/LeetCode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3010-divide-an-array-into-subarrays-with-minimum-cost-i/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/gajendrapawar01/LeetCode/tree/main/3028-ant-on-the-boundary/) | Easy |
+| [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -532,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/gajendrapawar01/LeetCode/tree/main/2639-find-the-width-of-columns-of-a-grid/) | Easy |
 | [2923-find-champion-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2923-find-champion-i/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/gajendrapawar01/LeetCode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |

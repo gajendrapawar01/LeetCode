@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3010-divide-an-array-into-subarrays-with-minimum-cost-i/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/gajendrapawar01/LeetCode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
+| [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2960-count-tested-devices-after-test-operations](https://github.com/gajendrapawar01/LeetCode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [2974-minimum-number-game](https://github.com/gajendrapawar01/LeetCode/tree/main/2974-minimum-number-game/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/gajendrapawar01/LeetCode/tree/main/3028-ant-on-the-boundary/) | Easy |
+| [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |

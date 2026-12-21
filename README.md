@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3028-ant-on-the-boundary](https://github.com/gajendrapawar01/LeetCode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -574,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/gajendrapawar01/LeetCode/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2900-longest-unequal-adjacent-groups-subsequence-i/) | Easy |
 | [2942-find-words-containing-character](https://github.com/gajendrapawar01/LeetCode/tree/main/2942-find-words-containing-character/) | Easy |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -735,6 +737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1408-string-matching-in-an-array](https://github.com/pawargajendra01/LeetCode/tree/master/1408-string-matching-in-an-array) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -827,6 +830,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2932-maximum-strong-pair-xor-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -837,6 +841,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/gajendrapawar01/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/gajendrapawar01/LeetCode/tree/main/0706-design-hashmap/) | Easy |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -850,4 +855,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/gajendrapawar01/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [1122-relative-sort-array](https://github.com/gajendrapawar01/LeetCode/tree/main/1122-relative-sort-array/) | Easy |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 <!---LeetCode Topics End-->

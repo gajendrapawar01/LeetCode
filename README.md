@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
+| [3046-split-the-array](https://github.com/gajendrapawar01/LeetCode/tree/main/3046-split-the-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2965-find-missing-and-repeated-values](https://github.com/gajendrapawar01/LeetCode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/gajendrapawar01/LeetCode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/gajendrapawar01/LeetCode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3046-split-the-array](https://github.com/gajendrapawar01/LeetCode/tree/main/3046-split-the-array/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -506,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2748-number-of-beautiful-pairs](https://github.com/gajendrapawar01/LeetCode/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/gajendrapawar01/LeetCode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/gajendrapawar01/LeetCode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3046-split-the-array](https://github.com/gajendrapawar01/LeetCode/tree/main/3046-split-the-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3046-split-the-array](https://github.com/gajendrapawar01/LeetCode/tree/main/3046-split-the-array/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/gajendrapawar01/LeetCode/tree/main/2974-minimum-number-game/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/gajendrapawar01/LeetCode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3038-maximum-number-of-operations-with-the-same-score-i/) | Easy |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -666,6 +668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/gajendrapawar01/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2970-count-the-number-of-incremovable-subarrays-i/) | Easy |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |

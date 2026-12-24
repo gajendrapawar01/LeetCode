@@ -760,6 +760,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/pawargajendra01/LeetCode/tree/master/0175-combine-two-tables) |
+| [0181-employees-earning-more-than-their-managers](https://github.com/gajendrapawar01/LeetCode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -271,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/gajendrapawar01/LeetCode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/gajendrapawar01/LeetCode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
+| [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -627,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/pawargajendra01/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/gajendrapawar01/LeetCode/tree/main/2760-longest-even-odd-subarray-with-threshold/) | Easy |
 | [2932-maximum-strong-pair-xor-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
+| [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -642,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2917-find-the-k-or-of-an-array](https://github.com/gajendrapawar01/LeetCode/tree/main/2917-find-the-k-or-of-an-array/) | Easy |
 | [2932-maximum-strong-pair-xor-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/gajendrapawar01/LeetCode/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
+| [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |

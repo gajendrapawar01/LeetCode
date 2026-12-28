@@ -272,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3074-apple-redistribution-into-boxes](https://github.com/gajendrapawar01/LeetCode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/gajendrapawar01/LeetCode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gajendrapawar01/LeetCode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/gajendrapawar01/LeetCode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gajendrapawar01/LeetCode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2923-find-champion-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2923-find-champion-i/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/gajendrapawar01/LeetCode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
+| [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -813,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/gajendrapawar01/LeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/gajendrapawar01/LeetCode/tree/main/2970-count-the-number-of-incremovable-subarrays-i/) | Easy |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3010-divide-an-array-into-subarrays-with-minimum-cost-i/) | Easy |
+| [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |

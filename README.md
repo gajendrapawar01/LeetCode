@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3095-shortest-subarray-with-or-at-least-k-i/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gajendrapawar01/LeetCode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
+| [3131-find-the-integer-added-to-array-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3131-find-the-integer-added-to-array-i/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |

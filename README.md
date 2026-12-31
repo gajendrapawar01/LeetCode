@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gajendrapawar01/LeetCode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
 | [3131-find-the-integer-added-to-array-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3131-find-the-integer-added-to-array-i/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/gajendrapawar01/LeetCode/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -552,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2965-find-missing-and-repeated-values](https://github.com/gajendrapawar01/LeetCode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3033-modify-the-matrix](https://github.com/gajendrapawar01/LeetCode/tree/main/3033-modify-the-matrix/) | Easy |
 | [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/gajendrapawar01/LeetCode/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |

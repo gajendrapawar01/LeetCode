@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3127-make-a-square-with-the-same-color](https://github.com/gajendrapawar01/LeetCode/tree/main/3127-make-a-square-with-the-same-color/) | Easy |
 | [3131-find-the-integer-added-to-array-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3131-find-the-integer-added-to-array-i/) | Easy |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/gajendrapawar01/LeetCode/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
+| [3151-special-array-i](https://github.com/gajendrapawar01/LeetCode/tree/main/3151-special-array-i/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
